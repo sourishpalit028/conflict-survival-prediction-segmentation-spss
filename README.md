@@ -180,9 +180,9 @@ conflict-survival-prediction-segmentation-spss/
 │   ├── 1.png                        # CHAID & Neural Net classification stream screenshot
 │   └── 2.png                        # TwoStep clustering stream screenshot
 ├── IBM_project.str                  # Complete IBM SPSS Modeler 19.0 stream file
+├── README.md                        # Interactive project documentation
 ├── problem_statement.pdf            # Formatted project problem statement document
-├── war_dataset_RU.xlsx              # Custom-simulated Russia–Ukraine conflict dataset
-└── README.md                        # Interactive project documentation
+└── war_dataset_RU.xlsx              # Custom-simulated Russia–Ukraine conflict dataset
 ```
 
 ---
